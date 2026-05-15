@@ -1,0 +1,8 @@
+# .NET
+bin/
+obj/
+.vs/
+
+# OS
+*.user
+*.suo
